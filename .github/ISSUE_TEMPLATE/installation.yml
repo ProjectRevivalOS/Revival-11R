@@ -1,0 +1,25 @@
+name: Installation problem
+description: Report a setup or recovery issue.
+body:
+  - type: markdown
+    attributes:
+      value: Share only sanitized evidence. Remove IMEI, serial numbers, phone numbers, account information, IP and MAC addresses, and tokens.
+  - type: input
+    id: version
+    attributes:
+      label: Project Revival version and hardware model
+      placeholder: Standard v1.0, CPH2487
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details and reproduction
+      description: "Which supported source build and route did you use? Which step failed? Include only the sanitized command and error."
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Sanitized evidence
+      description: Optional excerpts or cropped screenshots. Never attach private logs or full bugreports.

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://projectrevivalos.github.io/Revival-11R/sitemap.xml

@@ -1,0 +1,15 @@
+# License and provenance
+
+This repository publishes Project Revival documentation and project-created branding. No blanket open-source license is asserted for proprietary firmware, third-party applications, private project code or screenshots of third-party software. Existing notices and individual component terms remain applicable.
+
+| Component | Origin and distribution status |
+| --- | --- |
+| ColorOS India 17.0.1.201 system | OnePlus/OPPO firmware. Public redistribution permission has not been established. |
+| OxygenOS 16 .1302 hardware stack | Official OnePlus 11R firmware, including vendor and hardware components. Distribution permission is pending. |
+| Google Mobile Services and other bundled apps | Third-party packages. Public redistribution permission is unresolved. |
+| Audio controller, Revival Updater and RevCore | Project-developed components. Source dependencies, licenses, notices, and the allowed distribution set require per-component review before a separate release. |
+| Stock Linux kernel and relevant modules | The local release contains the unmodified stock 11R kernel `5.10.246-android12-9-o-g21d44ecba6e6`. Exact corresponding source and build materials have not been confirmed. |
+
+The OnePlusOSS [kernel](https://github.com/OnePlusOSS/android_kernel_oneplus_sm8475), [common kernel](https://github.com/OnePlusOSS/android_kernel_common_oneplus_sm8475), [modules and device tree](https://github.com/OnePlusOSS/android_kernel_modules_and_devicetree_oneplus_sm8475), and [kernel manifests](https://github.com/OnePlusOSS/kernel_manifest) are upstream references. Their existence does not identify the exact .1302 source or settle corresponding-source obligations. Preserve applicable notices and resolve those obligations before distributing covered binaries.
+
+The existing installer consumes prepared partition images. A user-supplied firmware route would need clean reconstruction from official inputs, a rights-reviewed patch set, checksum checks, and independent end-to-end validation. There is no distributable implementation of that route in this launch. The full archive and third-party applications are withheld.
