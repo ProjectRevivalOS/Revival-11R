@@ -2,7 +2,7 @@
 
 ## Is Standard Edition free?
 
-Yes. The firmware download will appear only after applicable distribution requirements are satisfied.
+Yes. RevCore uses official India firmware files you supply. The [build-only preview](INSTALLATION.md) has no flash operation.
 
 ## Is this an official OnePlus or OPPO build?
 
@@ -14,7 +14,7 @@ The only supported target is the OnePlus 11R India variant, CPH2487 / udon. The 
 
 ## Will my apps and files be preserved?
 
-Clean installation wipes userdata. The compatible update was designed to preserve it on the limited source builds in [installation](INSTALLATION.md). Keep a backup and app recovery options even for an eligible update.
+Local reconstruction runs on your PC. Staged tests preserved data on one development device. Clean installation would erase user data and remains unqualified. Maintain independent backups and account recovery options.
 
 ## Will banking apps, payments and native OTA work?
 

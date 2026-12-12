@@ -8,4 +8,4 @@
 - Updated the independent audio controller to 0.8, addressing the Dolby callback loop and adapting Gaming mode endpoint selection to 11R observations.
 - Removed unsupported donor Wi‑Fi declarations. Phase 4 observed concurrent Wi‑Fi and hotspot operation after the change.
 - Aligned Bluetooth feature declarations with the official 11R foundation. LE Audio broadcast sharing remains unsupported.
-- Packaged 24 verified partition images for the development release. Public firmware distribution remains pending.
+- Packaged 24 verified partition images for the development release. The RevCore preview rebuilds Standard locally from user-supplied firmware. Public flashing remains disabled.

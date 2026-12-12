@@ -1,25 +1,31 @@
-# Installation
+# RevCore Installer for OnePlus 11R India
 
-**Firmware downloads are pending.** This page documents the existing installer design for review. Clean installation remains pending end-to-end hardware qualification.
+**Build-only preview.** RevCore runs on your PC and checks 24 local partition images. Public flashing is disabled. There is no firmware archive to download from Project Revival.
 
-## Requirements
+## Before you start
 
-- OnePlus 11R India, CPH2487 / udon. The project records also identify the device as OP5961L1. A ColorOS software build string alone is insufficient to identify hardware.
-- Official OnePlus 11R OxygenOS 16 .1302 modem and hardware firmware already installed. The package assumes this foundation.
-- Unlocked bootloader, a reliable USB connection and current [Android SDK Platform-Tools](https://developer.android.com/tools/releases/platform-tools).
-- A current, independently readable backup. Include photos and files, authenticator recovery codes, access to accounts and app-specific exports. Unlocking or wiping can remove local data.
-- Confirmed idle snapshot state and verified release archive and image hashes. Stop if model, slot, snapshot status, allocation, or a checksum differs or cannot be checked.
+Use 64-bit Windows 10 or 11, [Python 3.12 or later](https://www.python.org/downloads/windows/) with Tcl/Tk and Python on PATH, and an existing [WSL 2 installation](https://learn.microsoft.com/windows/wsl/install) with a compatible Debian-based x86-64 distribution. Leave 22 GB free on a local NTFS volume plus 10 GB for Linux scratch and 17.52 GB for the two input ZIPs. If WSL shares the volume, add its scratch allowance to the Windows requirement.
 
-## Clean installation
+## Required official firmware
 
-The reviewed package contains `install_clean.ps1` and `install_clean.sh`. The clean flow verifies the image inventory, writes the boot-side images to one target slot in bootloader fastboot, writes the 17 logical images to the same slot in fastbootd, selects that slot, and **wipes userdata** before restarting. The scripts are withheld with the firmware pending release clearance and full hardware qualification. Historical copies differ in their preflight behavior. Missing or unknown snapshot evidence must be treated as a stop condition.
+Both inputs are source-independent OnePlus India OTA archives with product, build, payload metadata, full ZIP length and SHA-256 pinned in `standard-v1.json`. They carry the OEM partial-update manifest flag. None of the selected partitions requires a source-build image.
 
-## Compatible update
+| Input | Version | Verified local acquisition filename | Bytes | SHA-256 |
+|---|---|---|---:|---|
+| OnePlus 11R India / OP5961L1 | CPH2487_16.0.5.1302(EX01), OxygenOS 16 | `74a3520791264cfdbca076f40fc1ff48.zip` | 8,211,164,090 | `4d26269758bb6d97c02d962510158c0298f24f3909a7e8d4877ef84a6826c38c` |
+| OnePlus 15 India / OP611FL1 | CPH2745_17.0.1.201(EX01), ColorOS 17 | `69a6c985451e47f78054a256ac54218d.zip` | 9,301,191,889 | `c7ebbcf62c64895ec9c49fe0988b6f0b40a682d95b5c8a310457afb67de5d9db` |
 
-The Windows package also has `update_compatible.ps1`. Its actual write set is `system_ext`, `product`, `my_product` and `my_manifest` on the active slot. Its intended source is the matching unrooted Revival Phase 4 RC1, RC2 or RC3 build on .201/.1302. The package documentation limits this route to those sources. Verify the source build independently and use the official reviewed workflow once available.
+Use a copy of the original packages obtained through OnePlus's official software update channel or through [OnePlus India support](https://www.oneplus.in/support/softwareupgrade). A working, permanent official download URL for either exact archived build has not been verified. The preview does not download or rehost firmware. A filename can differ, but the bytes and OTA identity must match. An incremental update, another region, or a newer build cannot substitute.
 
-Dirty updates from stock OxygenOS, an original donor OTA, older ports, rooted builds, another model or another hardware baseline are unsupported. There is no automatic fallback to clean installation.
+## Build and verify
 
-## Post-install verification
+1. Use only a verified Project Revival preview ZIP and compare its SHA-256 with the release checksum. If a release is unavailable, wait for the official listing.
+2. Extract the ZIP into a separate writable folder. Run **Launch RevCore.cmd**, select both OTAs, the dependencies folder and an output parent.
+3. To obtain missing pinned tools, select **Fetch missing build tools from GitHub and Debian**. WSL must already be installed. RevCore uses root inside WSL for Linux ownership and SELinux attributes. It does not root the phone.
+4. Click **Verify and build**. Allow the current filesystem operation to finish if you pause. Select the same paths to resume. Validated outputs are reused.
+5. Review **BUILD-REPORT.json**. Every image must match. A failed verification stops the build. Use a new output folder for a conflicting or damaged job.
+6. Optional **Check phone** uses authorized USB debugging and Android SDK Platform-Tools. It checks CPH2487 and OP5961L1, unlock state, slot, snapshots and battery. This is a read-only diagnostic.
 
-Confirm the expected slot and build, complete an existing credential unlock on a compatible update, open backed-up test files and apps, and confirm SELinux reports Enforcing. Verify the updater identifies the edition and leaves native OTA installation disabled. If a command fails, capture its sanitized error and consult [recovery](RECOVERY.md). **Never relock the bootloader while modified firmware is installed.**
+## Hardware qualification
+
+Staged testing updated two logical partitions individually on an already running Standard device. A user reported app crashes on first boot after the system update. Apps worked after reboot. Clean installation, user migration from other firmware, and complete recovery remain unqualified. Keep independent backups. Never relock a modified device, switch slots blindly, or cancel a snapshot. See [recovery](RECOVERY.md) and [known issues](KNOWN_ISSUES.md).

@@ -14,7 +14,7 @@ The project keeps the ColorOS interface familiar and concentrates its engineerin
 | ColorOS foundation | 17.0.1.201 India |
 | Hardware firmware | OnePlus 11R OxygenOS 16 .1302 |
 | Release channel | Initial Public Beta |
-| Firmware download | Pending redistribution and kernel corresponding-source review |
+| Distribution | [RevCore Installer](INSTALLATION.md) · local build from official India firmware · public flashing disabled |
 | Native OTA | Disabled |
 
 ## Experience on the 11R
