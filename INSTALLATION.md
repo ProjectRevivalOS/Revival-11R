@@ -17,10 +17,16 @@ Both inputs are source-independent OnePlus India OTA archives with product, buil
 
 Use a copy of the original packages obtained through OnePlus's official software update channel or through [OnePlus India support](https://www.oneplus.in/support/softwareupgrade). A working, permanent official download URL for either exact archived build has not been verified. The preview does not download or rehost firmware. A filename can differ, but the bytes and OTA identity must match. An incremental update, another region, or a newer build cannot substitute.
 
+## Download
+
+- **Installer archive:** [`RevCore-Installer-Developer-Preview-0.2.zip`](downloads/RevCore-Installer-Developer-Preview-0.2.zip) (`173,256` bytes)
+- **SHA-256:** `00170c994e33eca2659ca2a1120ed98fc0976d489320abb31172a3cd94067dbd` ([`.sha256`](downloads/RevCore-Installer-Developer-Preview-0.2.zip.sha256))
+- Includes the signed `RevivalUpdater.apk` and `UcueAudioControl.apk` under `dependencies/` (author-authorized for the free build-only preview; zero private signing keys).
+
 ## Build and verify
 
-1. Use only a verified Project Revival preview ZIP and compare its SHA-256 with the release checksum. If a release is unavailable, wait for the official listing.
-2. Extract the ZIP into a separate writable folder. Run **Launch RevCore.cmd**, select both OTAs, the dependencies folder and an output parent.
+1. Download `RevCore-Installer-Developer-Preview-0.2.zip` and verify its SHA-256 (`00170c994e33eca2659ca2a1120ed98fc0976d489320abb31172a3cd94067dbd`).
+2. Extract the ZIP into a separate writable folder. Run **Launch RevCore.cmd**, select both OTAs, the included `dependencies` folder and an output parent.
 3. To obtain missing pinned tools, select **Fetch missing build tools from GitHub and Debian**. WSL must already be installed. RevCore uses root inside WSL for Linux ownership and SELinux attributes. It does not root the phone.
 4. Click **Verify and build**. Allow the current filesystem operation to finish if you pause. Select the same paths to resume. Validated outputs are reused.
 5. Review **BUILD-REPORT.json**. Every image must match. A failed verification stops the build. Use a new output folder for a conflicting or damaged job.
