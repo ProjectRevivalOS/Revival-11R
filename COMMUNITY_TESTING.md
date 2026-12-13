@@ -1,11 +1,11 @@
 # Project Revival Standard v1.0 — Community Clean-Install Qualification Guide
 
-**Public flashing, bootloader unlocking, and native OTA remain disabled in RevCore Desktop 1.0.1 Preview.**
-This guide explains how willing OnePlus 11R India (`CPH2487` / `OP5961L1`) volunteers can prepare, verify, and report readiness for a supervised clean-install qualification session.
+**Clean installation in RevCore Desktop 1.0.2 Beta is EXPERIMENTAL and physically unqualified.**
+Willing OnePlus 11R India (`CPH2487` / `OP5961L1`) testers can download `1.0.2 Beta`, reconstruct all 24 images locally, and run the guided clean-install workflow directly inside the app — no separate tester build or manual maintainer authorization is required.
 
 ## 1. Download
-- **Latest Preview (`1.0.1 Preview`, Windows x64, Unsigned):**
-  https://github.com/ProjectRevivalOS/Revival-11R/releases/tag/revcore-desktop-v1.0.1-preview
+- **RevCore Desktop 1.0.2 Beta (Windows x64, Unsigned):**
+  https://github.com/ProjectRevivalOS/Revival-11R/releases/tag/revcore-desktop-v1.0.2-beta
 - Always verify the `.sha256` checksum before extracting and running `RevCore.exe`.
 
 ## 2. Exact Device & Firmware Prerequisites
@@ -29,7 +29,7 @@ This guide explains how willing OnePlus 11R India (`CPH2487` / `OP5961L1`) volun
    `odm`, `odm_dlkm`, `vendor`, `vendor_dlkm`, `system`, `system_ext`, `product`, `my_product`, `my_stock`, `my_region`, `my_carrier`, `my_bigball`, `my_heytap`, `my_engineering`, `my_manifest`, `my_company`, `my_preload`
 4. **Finalize:** `--set-active=<slot>`, explicit consent-gated userdata wipe (`-w`), and `reboot`.
 
-*(Do not attempt to flash manually with `1.0.1 Preview` — public flashing is disabled. Testers complete local 24-image reconstruction + readiness export first, and then receive a separate maintainer-authorized qualification session/build if proceeding.)*
+*(RevCore Desktop `1.0.2 Beta` executes this exact mode-separated sequence automatically once all device, backup, recovery, and explicit data-wipe consent checks pass.)*
 
 ## 5. Google SetupWizard & First-Boot Checks
 - **Track A (if offered):** Defer optional Google sign-in during SetupWizard -> complete initial setup -> add Google account in Settings -> verify Play Store launches and installs/updates a free app.
