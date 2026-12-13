@@ -2,6 +2,8 @@
 
 **Build-only preview.** RevCore runs on your PC and checks 24 local partition images. Public flashing is disabled. There is no firmware archive to download from Project Revival.
 
+Looking for the [RevCore Desktop 1.0 preview guide](DESKTOP.md)? The available 0.2 preview below uses a separate Windows setup.
+
 ## Before you start
 
 Use 64-bit Windows 10 or 11, [Python 3.12 or later](https://www.python.org/downloads/windows/) with Tcl/Tk and Python on PATH, and an existing [WSL 2 installation](https://learn.microsoft.com/windows/wsl/install) with a compatible Debian-based x86-64 distribution. Leave 22 GB free on a local NTFS volume plus 10 GB for Linux scratch and 17.52 GB for the two input ZIPs. If WSL shares the volume, add its scratch allowance to the Windows requirement.

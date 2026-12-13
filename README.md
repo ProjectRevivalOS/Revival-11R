@@ -28,6 +28,10 @@ Native ColorOS light and dark appearance, a project-developed audio controller, 
 
 These sanitized on-device development captures show the ColorOS experience and an earlier displayed build string. [Screenshot inventory](screenshots/README.md).
 
+## RevCore Desktop
+
+The [native Windows preview](DESKTOP.md) is under review. It adds device health, personal file backups and local build guidance. Installation and recovery writes remain disabled.
+
 ## Release and support
 
 - [Project website](https://projectrevivalos.github.io/Revival-11R/)
