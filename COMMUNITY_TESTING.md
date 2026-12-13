@@ -42,7 +42,7 @@ Willing OnePlus 11R India (`CPH2487` / `OP5961L1`) testers can download `1.0.2 B
 
 ## 7. Structured Tester Feedback Checklist
 - [ ] Device model (`CPH2487` / `OP5961L1`) & starting OxygenOS `.1302` build confirmed
-- [ ] RevCore Desktop `1.0.1 Preview` built 24/24 images matching `BUILD-REPORT.json`
+- [ ] RevCore Desktop `1.0.2 Beta` built 24/24 images matching `BUILD-REPORT.json`
 - [ ] Backups verified independently on another device
 - [ ] SetupWizard Track A / Track B outcome & any first-boot crashes recorded
 - [ ] Core checks: encrypted unlock, SELinux Enforcing, Wi-Fi, Bluetooth, Dolby/audio, camera photo/video, 120 Hz display, charging, normal second reboot

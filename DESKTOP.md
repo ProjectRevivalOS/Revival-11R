@@ -1,8 +1,8 @@
-**Preview under review.** The public build-only Developer Preview 0.2 remains available separately in the [local build guide](INSTALLATION.md). The following instructions cover the new native preview once distributed.
+**Latest release:** [RevCore Desktop 1.0.2 Beta (Windows x64 · Unsigned)](https://github.com/ProjectRevivalOS/Revival-11R/releases/tag/revcore-desktop-v1.0.2-beta) (`71,289,232` B, SHA-256 `48d8305fdb71667667f06c617b8a097d64e726e863d692c12d77e83723d3c19e`). The CLI build-only Developer Preview 0.2 remains available separately in the [local build guide](INSTALLATION.md).
 
-# RevCore Desktop 1.0 Preview
+# RevCore Desktop 1.0.2 Beta
 
-RevCore for Windows x64 checks your OnePlus 11R India (CPH2487 / OP5961L1), helps copy personal files and builds Project Revival Standard 1.0 locally. The desktop preview is unsigned. Public installation, bootloader changes, automatic recovery and OTA installation are disabled.
+RevCore for Windows x64 checks your OnePlus 11R India (`CPH2487` / `OP5961L1`), copies personal files with SHA-256 verification, reconstructs Project Revival Standard 1.0 locally from official `.1302` + `.201` ZIPs, and executes either the **qualified 4-partition same-version repair** or the **experimental clean-install workflow** (physically unqualified — back up everything first). Bootloader unlocking, automatic recovery writes, full-ROM dirty updates, and native OTA remain disabled/unqualified.
 
 ## Connect
 
