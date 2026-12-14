@@ -14,7 +14,7 @@ The project keeps the ColorOS interface familiar and concentrates its engineerin
 | ColorOS foundation | 17.0.1.201 India |
 | Hardware firmware | OnePlus 11R OxygenOS 16 .1302 |
 | Release channel | Initial Public Beta |
-| Distribution | [RevCore Desktop 1.0.2 Beta](https://github.com/ProjectRevivalOS/Revival-11R/releases/tag/revcore-desktop-v1.0.2-beta) · [CLI Developer Preview 0.2](INSTALLATION.md) |
+| Distribution | [Installation suspended](DESKTOP.md) · [Local build only](INSTALLATION.md) |
 | Native OTA | Disabled |
 
 ## Experience on the 11R
@@ -30,7 +30,7 @@ These sanitized on-device development captures show the ColorOS experience and a
 
 ## RevCore Desktop
 
-[RevCore Desktop 1.0.2 Beta](https://github.com/ProjectRevivalOS/Revival-11R/releases/tag/revcore-desktop-v1.0.2-beta) ([guide](DESKTOP.md) · [community testing](COMMUNITY_TESTING.md)) checks device health, assists with personal file backups, reconstructs all 24 Standard v1.0 images from your official `.1302` and `.201` firmware ZIPs, and enables the **qualified 4-partition same-version repair** as well as the **experimental clean-install workflow** (physically unqualified — erases userdata). Bootloader unlocking, full-ROM dirty updates, full recovery, and native OTA remain disabled/unqualified.
+**RevCore Desktop 1.0.2 Beta is withdrawn from installation use. Do not install, update or repair a phone with this build. Experimental flashing has not completed hardware and recovery qualification. Clean installation can erase personal data. Existing Android installations need no action.**
 
 ## Release and support
 
