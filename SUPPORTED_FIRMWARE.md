@@ -12,5 +12,6 @@ Target hardware is **OnePlus 11R India (`CPH2487` / `OP5961L1`)** with an unlock
 
 RevCore automatically fetches and caches only the required verified byte ranges (`~1.89 GB`) from official OnePlus 11R OxygenOS 16 `CPH2487_16.0.5.1302(EX01)` (`4d26269758bb6d97c02d962510158c0298f24f3909a7e8d4877ef84a6826c38c`) along with pinned `apktool.jar` and OpenJDK 21 JRE.
 
-- `.201`, incremental OTAs, and non-India packages are unsupported in RevCore Desktop 1.0.
-- `adb.exe`, `fastboot.exe`, `make_f2fs.exe`, and `mke2fs.exe` are bundled inside RevCore Desktop 1.0.
+- `.201`, incremental OTAs, and non-India packages are unsupported in RevCore Desktop 1.1.0.
+- `adb.exe`, `fastboot.exe`, `make_f2fs.exe`, and `mke2fs.exe` are bundled inside RevCore Desktop 1.1.0.
+- **Dirty Update Policy:** Data-preserving dirty updates are enabled only for explicitly qualified source-to-target revisions (currently `.301` `CPH2487_REVCORE_17.0.2.301_STD` → `.301-r2` on Slot B). Future ROM upgrade paths must be individually qualified before being enabled.

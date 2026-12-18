@@ -14,7 +14,7 @@ The project keeps the ColorOS interface familiar and concentrates its engineerin
 | ColorOS foundation | 17.0.2.301 India |
 | Hardware firmware | OnePlus 11R OxygenOS 16 .1302 (automatic 1.89 GB blocks) |
 | Release channel | Public Release |
-| Distribution | [RevCore Desktop 1.0](https://github.com/ProjectRevivalOS/Revival-11R/releases/tag/revcore-desktop-v1.0.0) · Native Windows x64 (No WSL 2) |
+| Distribution | [RevCore Desktop 1.1.0](https://github.com/ProjectRevivalOS/Revival-11R/releases/tag/revcore-desktop-v1.1.0) · Native Windows x64 (No WSL 2) |
 | Native OTA | Disabled |
 
 ## Experience on the 11R
@@ -30,7 +30,7 @@ These sanitized on-device development captures show the ColorOS experience and a
 
 ## RevCore Desktop
 
-RevCore Desktop 1.0 builds and installs Project Revival Standard (.301) natively on Windows from the single official OnePlus 15 India `.301` ZIP you supply (no WSL 2, Python, or manual Java required; `.1302` hardware blocks are fetched once and cached). No complete proprietary ROM is hosted. Direct `.301` clean installation and same-release `.301` Slot B repair are verified on hardware. See [supported firmware](SUPPORTED_FIRMWARE.md) and [releases](https://github.com/ProjectRevivalOS/Revival-11R/releases/tag/revcore-desktop-v1.0.0).
+RevCore Desktop 1.1.0 builds and installs Project Revival Standard (`.301-r2`, with the obsolete built-in `UcueUpdater` removed) natively on Windows from the single official OnePlus 15 India `.301` ZIP you supply (no WSL 2, Python, or manual Java required; `.1302` hardware blocks are fetched once and cached). No complete proprietary ROM is hosted. Direct `.301-r2` clean installation, qualified `.301 → .301-r2` data-preserving dirty updates, and same-release `.301` Slot B repair are verified on hardware. Future ROM upgrade paths must be individually qualified before being enabled. See [supported firmware](SUPPORTED_FIRMWARE.md), [latest release](https://github.com/ProjectRevivalOS/Revival-11R/releases/tag/revcore-desktop-v1.1.0), and [historical v1.0.0](https://github.com/ProjectRevivalOS/Revival-11R/releases/tag/revcore-desktop-v1.0.0).
 
 ## Release and support
 
