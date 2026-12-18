@@ -1,5 +1,9 @@
 # FAQ
 
+## Can I update with .301 or install a downloaded ROM?
+
+No. RevCore Desktop builds Project Revival Standard 1.0 locally from the two supported official India ZIPs you supply. No complete proprietary ROM is hosted. Desktop is the primary distribution tool. Installation, dirty updates, repair, bootloader changes and native OTA are disabled. Review the [supported firmware](SUPPORTED_FIRMWARE.md).
+
 ## Is Standard Edition free?
 
 Yes. RevCore uses official India firmware files you supply. The [build-only preview](INSTALLATION.md) has no flash operation.

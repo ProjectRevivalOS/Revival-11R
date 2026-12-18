@@ -2,7 +2,7 @@
 
 **Build-only preview.** RevCore runs on your PC and checks 24 local partition images. Public flashing is disabled. There is no firmware archive to download from Project Revival.
 
-Looking for the [RevCore Desktop 1.0 preview guide](DESKTOP.md)? The available 0.2 preview below uses a separate Windows setup.
+Start with [RevCore Desktop 1.0.3 Developer Preview](DESKTOP.md) and check [supported firmware](SUPPORTED_FIRMWARE.md). No phone is needed to build. The following legacy 0.2 instructions use a separate Windows setup.
 
 ## Before you start
 

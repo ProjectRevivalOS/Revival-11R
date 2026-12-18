@@ -1,0 +1,198 @@
+{
+  "apk_signers": {
+    "RevivalUpdater.apk": "0aa24c42031e1fa44604864cca2959d965cbb82976146a077340f638c181bab3",
+    "UcueAudioControl.apk": "aa962041175a506d0364bdb383b91c9762666c35409776901be57f25bfa09a6d"
+  },
+  "assets": {
+    "DEPENDENCIES.md": "8145dccbccad3db9a511bd3111599b92ba5545490398274be5825d39d762ae30",
+    "dependencies/RevivalUpdater.apk": "c310730b4aec839266029336ad50f4254a2642a4ddee4ee035600bee47cd7924",
+    "dependencies/UcueAudioControl.apk": "1c31f36fdcf370a161b8a6965ea94affd93dc42df5d2c97b96cd1bbc1dbc93b5",
+    "dependency-inventory.json": "afb59f35ff65dd932e0653e11a978c0667720321dac4829685804d99f2f1e223",
+    "full_build.py": "4d60bdec11f19ff756e779dd1b9fb880d469a412b907afe2a0d3fce84b0e11bd",
+    "linux_stage.py": "972ade052cadeb8775f8cf49607b1d22a72cd3001a51ce38cfad4892b9d059a9",
+    "policy/privapp-permissions-ucue.xml": "21bf4337cdec36e439d5cb731bc5733e854b42559ef673414008bdf6381637e2",
+    "policy/ucue_persist_migrate.rc": "d437472b75cdf7618f281b40a402754537d7adc48d284f4bcfe5e9070b888d66",
+    "policy/ucue_updater_mac_permissions_entry.xml": "c457c35f00f25e36959d82324a3f4c7a9e31decda8d802d8f244f74d15f652e3",
+    "policy/ucue_updater_seapp_contexts": "a41e6b90650333c8a5680f244a591666521a5848e609ecadb3b39ef78fc9e5b9",
+    "policy/ucue_updater_system_ext.cil": "d926fb4ec3307af24b0697257cb535ac8c85421398926a36a14a9596bb30dcda",
+    "rebuild.py": "052a9224bba1edfdaa3a2421010080eb15443b81d2b5d824d176fb5cf6436a23",
+    "reconstruction.json": "afdd69088c40e9f56942c6bdfb438f79b8f23a7526d349054785e63323bc13a4",
+    "revcore.py": "4015896dda48e3f8f071a800f5db37d48ec3d05e21cb427fbb093648dfaa2dd6",
+    "revival-logo.png": "78d938e6fd1432ef041a5616fda2a3866f1126096543c3dd4e44d4cb1b34b68b",
+    "revival-public-certificates.zip": "a3e61a15a6d3db3c33b5eb69363f28abf950f75c619d71410ced8e1db852322f",
+    "setup_tools.py": "c539442b2b74fd8d9458073dbe1356207c22e0807508023c5addcf50353160da",
+    "standard-v1.json": "8e59da6a828bd81d95d383feab09d30130b09fff018f09a75d9f23811bbd72e5"
+  },
+  "edition": "Standard",
+  "id": "udon-in-201-std1-r1",
+  "images": {
+    "boot": {
+      "bytes": 201326592,
+      "sha256": "705ab86aa5d6b8d8ee45a2a9107777bd78c82f6e0dec9b11174c532087656c1b",
+      "source": "oxygenos"
+    },
+    "dtbo": {
+      "bytes": 25165824,
+      "sha256": "918d827392d6de7fe98f61b91c17ea7cf038ebeb99a552d8f05c065bccf23511",
+      "source": "oxygenos"
+    },
+    "my_bigball": {
+      "bytes": 335872,
+      "sha256": "d5fc02100b528046eaf468f6b605a560f909be8a7c14a44a2c6301ad7413869f",
+      "source": "coloros"
+    },
+    "my_carrier": {
+      "bytes": 335872,
+      "sha256": "73aaaefc645ca8f4dcf4517cee6fce2c912e781a7d2384fc6accf1267faaf8be",
+      "source": "coloros"
+    },
+    "my_company": {
+      "bytes": 4096,
+      "sha256": "4a463410e29e61b0c5bb6e575975bc34be0151958795283388251266dfc62ac2"
+    },
+    "my_engineering": {
+      "bytes": 12288,
+      "sha256": "8a3c2291b5ead84174f719ff07097f81a7523dc8ccc5b368c962725c0454e334"
+    },
+    "my_heytap": {
+      "bytes": 335872,
+      "sha256": "083e1ebbbdb9866bd562a7f3b44e439d91c340231f32bc2f13e1308ff8e4ef2d",
+      "source": "coloros"
+    },
+    "my_manifest": {
+      "bytes": 372736,
+      "sha256": "d5859a8509c49196013e9aab12ee5e9e8167ab3c001f4eebccdf78fd0667e109"
+    },
+    "my_preload": {
+      "bytes": 4096,
+      "sha256": "86f9a7dd423ece65aaefdfbfcc0ca3c9d04e8b207e73619b74c94c7e99b2e25e"
+    },
+    "my_product": {
+      "bytes": 3065315328,
+      "sha256": "d4da684a36832652ac24762e4f0881df00aa027ecbc5ee6297c79cb67e03d816"
+    },
+    "my_region": {
+      "bytes": 11964416,
+      "sha256": "6619219740a31fb984d232391e2b7255480b0c9394699561ac880737a14226af",
+      "source": "coloros"
+    },
+    "my_stock": {
+      "bytes": 3387555840,
+      "sha256": "998c566d7e8060b1d90e745c357f4b2866c7ff31b1eca2421b24d32ba36816d4",
+      "source": "coloros"
+    },
+    "odm": {
+      "bytes": 1684901888,
+      "sha256": "5f510662f476bb972ecf3ddc4cc6d1d0b3c62c15b9c381a5b0d25320a87c1457",
+      "source": "oxygenos"
+    },
+    "odm_dlkm": {
+      "bytes": 348160,
+      "sha256": "8c2dcd430d19f9b9d631869f17e0f630f1755a0af0fac3701df98b29a0a1173a",
+      "source": "oxygenos"
+    },
+    "product": {
+      "bytes": 160796672,
+      "sha256": "3cd9368c509d2eebb2d7ded81a660be86c83b3bf13a32fdd4ac313943e7028ec"
+    },
+    "recovery": {
+      "bytes": 104857600,
+      "sha256": "5ad9c9451734cac2aa2693f968da41c4bad052073ee19d0bbaf8a43235d28972",
+      "source": "oxygenos"
+    },
+    "system": {
+      "bytes": 856088576,
+      "sha256": "b0d4004ec086cc1395768dcb5817e4a2e9797274ab21342af3eeadb70472a2cd"
+    },
+    "system_ext": {
+      "bytes": 1003708416,
+      "sha256": "d78c39a4651e92303355d235bc52aaace32602e867c6340247643545378ff011"
+    },
+    "vbmeta": {
+      "bytes": 12288,
+      "sha256": "b27ac9882e8dd3863949215e64fe00bf3dceb58a5b41d4dfdb7d924a617abf99",
+      "source": "oxygenos"
+    },
+    "vbmeta_system": {
+      "bytes": 4096,
+      "sha256": "6545fc12080f2fb292a88e9d60a23d326c9d7783985b36173d9972856cc6ed88",
+      "source": "oxygenos"
+    },
+    "vbmeta_vendor": {
+      "bytes": 4096,
+      "sha256": "d13a8e3d3999a05362f431d1bea514d342d8724e49a135118cc1622a5b39dbe9",
+      "source": "oxygenos"
+    },
+    "vendor": {
+      "bytes": 677064704,
+      "sha256": "fd8794754c40aca9339c5004be7ce902093849a7107b7074913ae74d31761cee",
+      "source": "oxygenos"
+    },
+    "vendor_boot": {
+      "bytes": 201326592,
+      "sha256": "fc34284dd509511957d9eddb7e06995ed1e0800be43c54af1a77238cf435ad45",
+      "source": "oxygenos"
+    },
+    "vendor_dlkm": {
+      "bytes": 163004416,
+      "sha256": "b16433710623de8944ccce1366e0d2753d262676d2891e145f80eb67245fefaf",
+      "source": "oxygenos"
+    }
+  },
+  "inputs": {
+    "coloros": {
+      "build": "CPH2745_17.0.1.201(EX01)",
+      "bytes": 9301191889,
+      "filename": "69a6c985451e47f78054a256ac54218d.zip",
+      "manufacturer": "OnePlus",
+      "metadata": {
+        "ota-id": "CPH2745_11.C.80_1800_202610290517",
+        "ota-type": "AB",
+        "post-build": "OnePlus/CPH2745IN/OP611FL1:17/CP2A.260605.016/B.R4T3.50a3663-29f0eba-29fce1c:user/release-keys",
+        "post-sdk-level": "37",
+        "pre-device": "OP611FL1",
+        "product_name": "CPH2745IN",
+        "version_name": "CPH2745_17.0.1.201(EX01)"
+      },
+      "payload_bytes": 9301185621,
+      "payload_metadata_sha256_base64": "OZSjDgNiMpBtFA4+4CFurFcZAsAKOXb7ciNP/KwM4AA=",
+      "payload_sha256": "114eb380a6395d8524cbc70123614369454c18a147e03d3fbf3ec5124a33c9be",
+      "region": "India",
+      "sha256": "c7ebbcf62c64895ec9c49fe0988b6f0b40a682d95b5c8a310457afb67de5d9db"
+    },
+    "oxygenos": {
+      "build": "CPH2487_16.0.5.1302(EX01)",
+      "bytes": 8211164090,
+      "filename": "74a3520791264cfdbca076f40fc1ff48.zip",
+      "manufacturer": "OnePlus",
+      "metadata": {
+        "ota-id": "CPH2487_11.H.60_3600_202611030149",
+        "ota-type": "AB",
+        "post-build": "OnePlus/CPH2487/OP5961L1:16/BP2A.250605.015/T.R4T3.178626b_f42338_dd4088:user/release-keys",
+        "post-sdk-level": "36",
+        "pre-device": "OP5961L1",
+        "product_name": "CPH2487",
+        "version_name": "CPH2487_16.0.5.1302(EX01)"
+      },
+      "payload_bytes": 8211157350,
+      "payload_metadata_sha256_base64": "N2DgAsdAjMMRuv9CGqPZkFHMKbNGHDRkChLypWqjH8I=",
+      "payload_sha256": "c5593d92b8700475ce4c239c2349fd8dd0debbabbcc8d3d86db978835cb95311",
+      "region": "India",
+      "sha256": "4d26269758bb6d97c02d962510158c0298f24f3909a7e8d4877ef84a6826c38c"
+    }
+  },
+  "layout": "udon-7-physical-17-logical",
+  "minimum_engine": "1.0.3",
+  "operation": "reconstruct-standard-v1",
+  "paths": [],
+  "qualification": {
+    "generation": "exact-24",
+    "installation": "blocked",
+    "runtime": "staged-smoke"
+  },
+  "release": "1.0",
+  "revoked": false,
+  "schema": 1,
+  "sequence": 1,
+  "target": "CPH2487/OP5961L1/IN"
+}

@@ -1,5 +1,9 @@
 # Changelog
 
+## Desktop 1.0.3 Developer Preview
+
+Signed build-only .201 pack, offline firmware references and standalone PC generation. Removed experimental physical operations. Existing Android installations are unchanged.
+
 ## Standard v1.0 · Initial Public Beta
 
 - Preserved the ColorOS 17.0.1.201 India system experience on the OnePlus 11R OxygenOS 16 .1302 hardware foundation.

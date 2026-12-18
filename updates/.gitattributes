@@ -1,3 +1,6 @@
 manifest.json text eol=lf
 manifest.sig binary
 desktop-public.pem text eol=lf
+
+compat.json binary
+compat.sig binary

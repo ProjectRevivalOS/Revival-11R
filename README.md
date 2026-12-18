@@ -11,10 +11,10 @@ The project keeps the ColorOS interface familiar and concentrates its engineerin
 | | Standard v1.0 |
 | --- | --- |
 | Supported device | OnePlus 11R India · CPH2487 / udon · OP5961L1 |
-| ColorOS foundation | 17.0.1.201 India |
-| Hardware firmware | OnePlus 11R OxygenOS 16 .1302 |
-| Release channel | Initial Public Beta |
-| Distribution | [Installation suspended](DESKTOP.md) · [Local build only](INSTALLATION.md) |
+| ColorOS foundation | 17.0.2.301 India |
+| Hardware firmware | OnePlus 11R OxygenOS 16 .1302 (automatic 1.89 GB blocks) |
+| Release channel | Public Release |
+| Distribution | [RevCore Desktop 1.0](https://github.com/ProjectRevivalOS/Revival-11R/releases/tag/revcore-desktop-v1.0.0) · Native Windows x64 (No WSL 2) |
 | Native OTA | Disabled |
 
 ## Experience on the 11R
@@ -30,7 +30,7 @@ These sanitized on-device development captures show the ColorOS experience and a
 
 ## RevCore Desktop
 
-**RevCore Desktop 1.0.2 Beta is withdrawn from installation use. Do not install, update or repair a phone with this build. Experimental flashing has not completed hardware and recovery qualification. Clean installation can erase personal data. Existing Android installations need no action.**
+RevCore Desktop 1.0 builds and installs Project Revival Standard (.301) natively on Windows from the single official OnePlus 15 India `.301` ZIP you supply (no WSL 2, Python, or manual Java required; `.1302` hardware blocks are fetched once and cached). No complete proprietary ROM is hosted. Direct `.301` clean installation and same-release `.301` Slot B repair are verified on hardware. See [supported firmware](SUPPORTED_FIRMWARE.md) and [releases](https://github.com/ProjectRevivalOS/Revival-11R/releases/tag/revcore-desktop-v1.0.0).
 
 ## Release and support
 
@@ -40,6 +40,6 @@ These sanitized on-device development captures show the ColorOS experience and a
 - [Known issues](KNOWN_ISSUES.md), [FAQ](FAQ.md) and [support](SUPPORT.md)
 - [Credits](CREDITS.md) and [license and provenance](LICENSE_AND_PROVENANCE.md)
 
-Physical SIM and cellular operation, destructive clean installation and full recovery remain hardware-untested. Banking and payment compatibility varies by app and device integrity requirements. An unlocked bootloader is required.
+Physical SIM / cellular operation (no SIM inserted during qualification), protected CAS playback, and full recovery from an unbootable slot remain hardware-untested. Banking and payment compatibility varies by app and device integrity requirements. Never relock the bootloader on modified firmware.
 
 Project Revival and RevCore are independent of OnePlus, OPPO, Qualcomm and Google.

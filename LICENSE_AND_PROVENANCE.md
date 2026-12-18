@@ -1,5 +1,9 @@
 # License and provenance
 
+## Desktop 1.0.3
+
+The free build-only package contains the project recipes, public certificates and two authorized project APKs. Qt and PySide 6.12.1 are dynamically loaded. See RUNTIME.txt, licenses/Qt-notices.zip, licenses/source-index.txt and the accompanying source archives. Third-party terms remain in force. Obtain official inputs independently. Local processing does not grant redistribution rights.
+
 This repository publishes Project Revival documentation and project-created branding. No blanket open-source license is asserted for proprietary firmware, third-party applications, private project code or screenshots of third-party software. Existing notices and individual component terms remain applicable.
 
 | Component | Origin and distribution status |
