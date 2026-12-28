@@ -2,10 +2,12 @@
 
 ## 2026-12-28 · Deep Stability Audit & Crash-Reporting Update (Docs Only)
 
-- Documented an open tester report of multiple automatic app crashes in [KNOWN_ISSUES.md](KNOWN_ISSUES.md) — root cause remains unconfirmed pending tester crash logs.
+- Documented an open tester report of multiple automatic app crashes in [KNOWN_ISSUES.md](KNOWN_ISSUES.md) — root cause remains unconfirmed pending tester logs / 8 GB RAM / fresh-install reproduction.
+- Completed a 61-app cold-start sweep on `.301-r4` (`24/24` 3rd-party + `37/37` system/Google/OEM + Dolby Atmos `Movie` ↔ `Smart` toggle): `0` crashes, `0` ANRs, `0` AVCs on the 16 GB development handset.
+- Identified and verified the `.301` swap-thrashing root cause in `oplus-services.jar`: `BaseParser.getParseContent()` replaces `sys_osense_feature_common_config.xml` with `sys_custom_osense_feature_common_config.xml` (no merge), while `SwapConfigHelper` merges `sys_custom_mm_swap_config.xml` over `.301`'s UFS 4.1 `sys_mm_swap_config.xml` (`activeSwap=true` `bgDurThd=1000` ms, `aggrSwap=true`).
+- Built and two-boot verified local `.301-r5` `my_product` (`-4,096` B vs `.301-r4`, `0` readback mismatches) restoring merged `AppMng`/`Memory`/`CPU`/`IO` + `.1302` `dynamicSwappinessConfig` + `AllowCompressOnBigCore=false` and adding `sys_custom_mm_swap_config.xml` disabling `activeSwap`/`aggrSwap`/`workStation`/`mmMiniPSwap`/`nandSwap`: `pswpout` dropped `-52%` at matched uptime (`1.08 GiB` vs `2.25 GiB`), active-app shrink ratio dropped `90` → `20`, Camera cold launch `587/451/473 ms`, Gallery `424 ms`, `0` AVCs/ANRs/app crashes across both boots.
 - Added sanitized ADB crash-capture instructions in [SUPPORT.md](SUPPORT.md) (`logcat -b crash`, `exit-info`, `dropbox`, memory/swap metrics).
-- Documented the 64-bit-only (`arm64-v8a`, no `app_process32`) app limitation and confirmed `.301-r2` donor/hardware-flag defects found by static audit (`sys_custom_osense_feature_common_config.xml`, `google_aicore_SM8850.xml` + `~197.5 MB` `SM8850` `aisubsystem` assets, wireless-charging/eSIM/Dolby Vision/shoulder-key/`wcn7861`/LRA haptic leaks, `refresh_rate_config.xml` core UI entries, `camera.private.log.enable`, `disable_backpressure`, `material_blur_switch`, `disable_client_composition_cache`).
-- Prepared and boot-verified local `.301-r3` (`77.6 hr`, `0` app crashes/ANRs) and `.301-r4` (`-188.35 MiB`, 2 boots, `0` app crashes/ANRs/AVCs) `my_product` candidates on the development handset without altering the published `RevCore Desktop 1.1.0` (`.301-r2`) release assets.
+- Documented the 64-bit-only (`arm64-v8a`, no `app_process32`, no `tango`/`otranslator` binary) app limitation, factory `MSPService.apk` `2.4.2` `libmmkv.so` pointer-tag crash (`tombstone_00` on initial clean install), `keystore2`/`rkpd` HTTP `403`, and confirmed `.301-r2` donor/hardware-flag defects found by static audit without altering published `RevCore Desktop 1.1.0` (`.301-r2`) release assets.
 
 ## RevCore Desktop 1.1.0 (`.301-r2` · 2026-12-18)
 
