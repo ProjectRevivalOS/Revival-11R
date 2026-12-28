@@ -1,11 +1,11 @@
-# Installation Guide — RevCore Desktop 1.1.0 (`.301-r2`)
+# Installation Guide — RevCore Desktop 1.1.1 (`.301-r5`)
 
-> **Stability Notice (2026-12-28):** One tester reported multiple apps crashing automatically on `.301-r2` (investigation open — logs needed). Review [KNOWN_ISSUES.md](KNOWN_ISSUES.md) before installing, especially the **64-bit-only app** limitation, and use [SUPPORT.md](SUPPORT.md) to capture crash logs if you encounter issues.
+> **Notes (2026-12-28):** `.301-r5` resolves the osense/swap thrashing bug and strips leftover `SM8850`/wireless/eSIM flags. One tester previously reported multi-app crashes on `.301-r2` (investigation remains open pending tester logs / 8 GB RAM testing). Review [KNOWN_ISSUES.md](KNOWN_ISSUES.md) before installing, especially the **64-bit-only app** limitation, and use [SUPPORT.md](SUPPORT.md) to capture crash logs if you encounter issues.
 
-Use **[RevCore Desktop 1.1.0](https://github.com/ProjectRevivalOS/Revival-11R/releases/tag/revcore-desktop-v1.1.0)** on 64-bit Windows 10/11 (no WSL 2, Python, or manual Java required). Check [supported firmware](SUPPORTED_FIRMWARE.md) for the single required OnePlus 15 India `.301` ZIP; RevCore automatically downloads and caches the required `~1.89 GB` of verified OnePlus 11R `.1302` hardware blocks once.
+Use **[RevCore Desktop 1.1.1](https://github.com/ProjectRevivalOS/Revival-11R/releases/tag/revcore-desktop-v1.1.1)** on 64-bit Windows 10/11 (no WSL 2, Python, or manual Java required). Check [supported firmware](SUPPORTED_FIRMWARE.md) for the single required OnePlus 15 India `.301` ZIP; RevCore automatically downloads and caches the required `~1.89 GB` of verified OnePlus 11R `.1302` hardware blocks once.
 
-- **Clean install:** Erases userdata and metadata (`fastboot -w`). Back up all personal data first.
-- **Dirty update:** Enabled **only** for `.301` (`CPH2487_REVCORE_17.0.2.301_STD`) → `.301-r2` on Slot B (`system_ext_b` only, userdata preserved).
+- **Clean install:** Erases userdata and metadata (`fastboot -w`). Back up all personal data first. Fresh `-w` clean install on `.301-r5` has not yet been separately re-tested (clean install was physically verified on `.301`).
+- **Dirty update:** Enabled **only** for qualified `.301` (`CPH2487_REVCORE_17.0.2.301_STD`) → `.301-r5` on Slot B (`system_ext_b` & `my_product_b`, shrinking `my_product_b`, userdata preserved).
 - **After first boot:** Complete SetupWizard, update Google Play Services & Android System WebView, reboot once, and avoid restoring **32-bit-only APKs** (unsupported on `.301`).
 - **Safety:** Never relock the bootloader, never switch slots blindly, and keep independent backups. See [RECOVERY.md](RECOVERY.md).
 

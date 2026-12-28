@@ -1,5 +1,12 @@
 # Changelog
 
+## RevCore Desktop 1.1.1 (`.301-r5` · 2026-12-28)
+
+- Promoted **`.301-r5`** `my_product` (`2,866,565,120` B, SHA-256 `1daa13914e74bafcd06ce37c2678674882cf7eeef3f7e43e263e8f8074793b09`) via signed `udon-in-301-std-r5` and native Windows pack `301-r5-my_product.pack` (`1,783,933` B, SHA-256 `fedfbb0330fd55c234e4de2203670cd139fa9d52cc5e868857f1e95849c6fd27`, exact zero-WSL match), retaining `r1` and `r2` packs.
+- Enabled qualified `.301` → `.301-r5` data-preserving dirty updates (Slot B, `system_ext_b` & `my_product_b`, shrinking `my_product_b`). Fresh `-w` clean install on `.301-r5` remains pending separate re-test.
+- Added missing dirty-update confirmation prompt text, bumped app/version strings to `1.1.1`, and set `cwd`/`PATH` to bundled `platform-tools` in `device.py` so `fastboot -w` always locates `make_f2fs.exe` / `mke2fs.exe` on clean Windows PCs.
+- Passed `87/87` automated tests (`6.690s`, `OK`), clean temp extraction (`GUI_ALIVE=True`, `LISTEN_PORTS=0`), and Microsoft Defender (`0` threats on ZIP and EXE).
+
 ## 2026-12-28 · Deep Stability Audit & Crash-Reporting Update (Docs Only)
 
 - Documented an open tester report of multiple automatic app crashes in [KNOWN_ISSUES.md](KNOWN_ISSUES.md) — root cause remains unconfirmed pending tester logs / 8 GB RAM / fresh-install reproduction.
