@@ -5,7 +5,7 @@
 - Documented an open tester report of multiple automatic app crashes in [KNOWN_ISSUES.md](KNOWN_ISSUES.md) — root cause remains unconfirmed pending tester crash logs.
 - Added sanitized ADB crash-capture instructions in [SUPPORT.md](SUPPORT.md) (`logcat -b crash`, `exit-info`, `dropbox`, memory/swap metrics).
 - Documented the 64-bit-only (`arm64-v8a`, no `app_process32`) app limitation and confirmed `.301-r2` donor/hardware-flag defects found by static audit (`sys_custom_osense_feature_common_config.xml`, `google_aicore_SM8850.xml` + `~197.5 MB` `SM8850` `aisubsystem` assets, wireless-charging/eSIM/Dolby Vision/shoulder-key/`wcn7861`/LRA haptic leaks, `refresh_rate_config.xml` core UI entries, `camera.private.log.enable`, `disable_backpressure`, `material_blur_switch`, `disable_client_composition_cache`).
-- Prepared local `.301-r3` (boot-verified on the development handset) and `.301-r4` (local candidate, awaiting hardware qualification) `my_product` images without altering the published `RevCore Desktop 1.1.0` (`.301-r2`) release assets.
+- Prepared and boot-verified local `.301-r3` (`77.6 hr`, `0` app crashes/ANRs) and `.301-r4` (`-188.35 MiB`, 2 boots, `0` app crashes/ANRs/AVCs) `my_product` candidates on the development handset without altering the published `RevCore Desktop 1.1.0` (`.301-r2`) release assets.
 
 ## RevCore Desktop 1.1.0 (`.301-r2` · 2026-12-18)
 
