@@ -1,8 +1,21 @@
-# RevCore Installer for OnePlus 11R India
+# Installation Guide — RevCore Desktop 1.1.0 (`.301-r2`)
 
-**Build-only preview.** RevCore runs on your PC and checks 24 local partition images. Public flashing is disabled. There is no firmware archive to download from Project Revival.
+> **Stability Notice (2026-12-28):** One tester reported multiple apps crashing automatically on `.301-r2` (investigation open — logs needed). Review [KNOWN_ISSUES.md](KNOWN_ISSUES.md) before installing, especially the **64-bit-only app** limitation, and use [SUPPORT.md](SUPPORT.md) to capture crash logs if you encounter issues.
 
-Start with [RevCore Desktop 1.0.3 Developer Preview](DESKTOP.md) and check [supported firmware](SUPPORTED_FIRMWARE.md). No phone is needed to build. The following legacy 0.2 instructions use a separate Windows setup.
+Use **[RevCore Desktop 1.1.0](https://github.com/ProjectRevivalOS/Revival-11R/releases/tag/revcore-desktop-v1.1.0)** on 64-bit Windows 10/11 (no WSL 2, Python, or manual Java required). Check [supported firmware](SUPPORTED_FIRMWARE.md) for the single required OnePlus 15 India `.301` ZIP; RevCore automatically downloads and caches the required `~1.89 GB` of verified OnePlus 11R `.1302` hardware blocks once.
+
+- **Clean install:** Erases userdata and metadata (`fastboot -w`). Back up all personal data first.
+- **Dirty update:** Enabled **only** for `.301` (`CPH2487_REVCORE_17.0.2.301_STD`) → `.301-r2` on Slot B (`system_ext_b` only, userdata preserved).
+- **After first boot:** Complete SetupWizard, update Google Play Services & Android System WebView, reboot once, and avoid restoring **32-bit-only APKs** (unsupported on `.301`).
+- **Safety:** Never relock the bootloader, never switch slots blindly, and keep independent backups. See [RECOVERY.md](RECOVERY.md).
+
+---
+
+## Legacy Archive: RevCore Installer Developer Preview 0.2 (`.201`, Build-Only)
+
+**Legacy build-only preview (superseded by RevCore Desktop 1.1.0).** Public flashing is disabled in 0.2. There is no firmware archive to download from Project Revival.
+
+Start with [RevCore Desktop 1.1.0](https://github.com/ProjectRevivalOS/Revival-11R/releases/tag/revcore-desktop-v1.1.0) and check [supported firmware](SUPPORTED_FIRMWARE.md). The following legacy 0.2 instructions use a separate Windows + WSL 2 setup.
 
 ## Before you start
 

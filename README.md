@@ -40,6 +40,6 @@ RevCore Desktop 1.1.0 builds and installs Project Revival Standard (`.301-r2`, w
 - [Known issues](KNOWN_ISSUES.md), [FAQ](FAQ.md) and [support](SUPPORT.md)
 - [Credits](CREDITS.md) and [license and provenance](LICENSE_AND_PROVENANCE.md)
 
-Physical SIM / cellular operation (no SIM inserted during qualification), protected CAS playback, and full recovery from an unbootable slot remain hardware-untested. Banking and payment compatibility varies by app and device integrity requirements. Never relock the bootloader on modified firmware.
+Physical SIM / cellular operation (no SIM inserted during qualification), protected CAS playback, and full recovery from an unbootable slot remain hardware-untested. **`.301` is 64-bit-only (`arm64-v8a`; no 32-bit APKs).** A tester-reported multi-app crash investigation is currently open (logs needed) — see [KNOWN_ISSUES.md](KNOWN_ISSUES.md) and the sanitized ADB crash-capture guide in [SUPPORT.md](SUPPORT.md). Banking and payment compatibility varies by app and device integrity requirements. Never relock the bootloader on modified firmware.
 
 Project Revival and RevCore are independent of OnePlus, OPPO, Qualcomm and Google.
